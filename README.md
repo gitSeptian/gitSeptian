@@ -29,7 +29,6 @@
 |---|---|
 | [**dotnet10-microservices-starter**](https://github.com/gitSeptian/dotnet10-microservices-starter) | Production-ready starter for .NET 10 microservices |
 | [**dotnet-guide**](https://github.com/gitSeptian/dotnet-guide) | Practical guide & notes for modern .NET development |
-| [**MONITA**](https://github.com/gitSeptian/MONITA) | Asset monitoring app (Flutter / Dart) |
 
 ### 🧰 Tech stack
 
