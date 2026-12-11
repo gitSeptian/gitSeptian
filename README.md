@@ -11,11 +11,9 @@
 ### 🧑‍💻 About me
 
 - 🛠️ **9+ years** shipping full-stack .NET systems — ASP.NET Core, EF Core, microservices
-- 🏛️ Worked on **Coretax**, Indonesia's national tax administration platform
 - 🔥 Built and enhanced systems for **PT Perusahaan Gas Negara (PGN)**
 - ✈️ Developed the **booking engine API for Garuda Indonesia** domestic flights at Travelport
 - 💼 Now helping SMEs as an **independent IT consultant** — architecture, API design, legacy modernization
-- 🎾 Founder of **Javero**, a padel sportswear brand
 
 ### 🚀 Currently building
 
