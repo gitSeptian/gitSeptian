@@ -11,7 +11,6 @@
 ### 🧑‍💻 About me
 
 - 🛠️ **9+ years** shipping full-stack .NET systems — ASP.NET Core, EF Core, microservices
-- 🔥 Built and enhanced systems for **PT Perusahaan Gas Negara (PGN)**
 - ✈️ Developed the **booking engine API for Garuda Indonesia** domestic flights at Travelport
 - 💼 Now helping SMEs as an **independent IT consultant** — architecture, API design, legacy modernization
 
