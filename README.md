@@ -14,14 +14,6 @@
 - ✈️ Developed the **booking engine API for Garuda Indonesia** domestic flights at Travelport
 - 💼 Now helping SMEs as an **independent IT consultant** — architecture, API design, legacy modernization
 
-### 🚀 Currently building
-
-| Project | What it is | Stack |
-|---|---|---|
-| **Tuckin** | Content-saver app — save, organize & resurface anything from the web | .NET · Go worker · Python engine |
-| **Kinclong** | Home-cleaning service app — booking, payments, refunds | .NET |
-| **GoalCoach** | AI voice reminder that keeps you on track with your goals | AI · Mobile |
-
 ### 📌 Featured open source
 
 | Repo | Description |
